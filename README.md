@@ -70,9 +70,3 @@ To have this audit every Claude Code session on your machine:
   for human-readable timing, not sub-100ms precision.
 - No file locking on the log append. A genuine race between two truly concurrent hook writes could in theory
   garble a single line; the loader skips unparseable lines safely rather than crashing.
-
-## The pitch
-
-"I built an audit trail using Claude Code's `PreToolUse` and `PostToolUse` hooks — the same execution-time
-governance pattern Runlayer implements at enterprise scale via a gateway layer, just applied locally with native
-hooks instead of a proxy."
